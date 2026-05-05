@@ -1,0 +1,7 @@
+C:\Users\lab_services_student\source\repos\PROG_ICE_04\PROG_ICE_04\bin\Debug\PROG_ICE_04.exe.config
+C:\Users\lab_services_student\source\repos\PROG_ICE_04\PROG_ICE_04\bin\Debug\PROG_ICE_04.exe
+C:\Users\lab_services_student\source\repos\PROG_ICE_04\PROG_ICE_04\bin\Debug\PROG_ICE_04.pdb
+C:\Users\lab_services_student\source\repos\PROG_ICE_04\PROG_ICE_04\obj\Debug\PROG_ICE_04.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\source\repos\PROG_ICE_04\PROG_ICE_04\obj\Debug\PROG_ICE_04.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\PROG_ICE_04\PROG_ICE_04\obj\Debug\PROG_ICE_04.exe
+C:\Users\lab_services_student\source\repos\PROG_ICE_04\PROG_ICE_04\obj\Debug\PROG_ICE_04.pdb
